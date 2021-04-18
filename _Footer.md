@@ -1,3 +1,3 @@
-![KeyCombiner Logo](https://github.com/tkainrad/keycombiner/blob/9ceca6501c87dca1e37ea12be2a0658691e8ece5/Resources/logo.png)
+![KeyCombiner Logo](https://github.com/tkainrad/keycombiner/blob/a067eb48a94b6ef0a9176e9e16aaf172cc52ed7f/Resources/logo-transparent.png)
 
 [Blog](https://tkainrad.dev/tags/keycombiner/) | [Twitter](https://twitter.com/keycombiner)
