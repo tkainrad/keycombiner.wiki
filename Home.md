@@ -12,4 +12,4 @@ Please check back in a few days to find actual content.
 # Table of Contents
 
 [Text Snippets](Text-Snippets)  
-[Context VS Category](Context-VS-Category.md)
+[Context VS Category](Context-VS-Category)
