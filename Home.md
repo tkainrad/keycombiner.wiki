@@ -12,5 +12,5 @@ Please check back in a few days to find more content.
 # Table of Contents
 
 [Text Snippets](Text-Snippets)  
-[Context VS Category](Context-VS-Category)
-[Building large custom Collections](Building-large-custom-Collections)
+[Context VS Category](Context-VS-Category)  
+[Building Large Custom Collections](Building-large-custom-Collections)
