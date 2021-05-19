@@ -46,5 +46,5 @@ For a combination to work properly during practice, it is also important that ke
 * <kbd>/</kbd>
 * <kbd>\</kbd>
 * <kbd>*</kbd>
-* numpad keys
-  <kbd>numpad0` - `numpad9`
+* Numpad keys:
+  - <kbd>numpad0</kbd> - <kbd>numpad9</kbd>
