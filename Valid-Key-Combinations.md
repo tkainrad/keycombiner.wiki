@@ -30,7 +30,7 @@ For a combination to work properly during practice, it is also important that ke
 * <kbd>space</kbd>
 * <kbd>pageup</kbd> and <kbd>pagedown</kbd>
 * <kbd>home</kbd> and <kbd>end</kbd>
-<kbd>up</kbd>, <kbd>down</kbd>, <kbd>left</kbd> and <kbd>right</* kbd>
+<kbd>up</kbd>, <kbd>down</kbd>, <kbd>left</kbd> and <kbd>right</kbd>
 * <kbd>ins</kbd>
 * <kbd>del</kbd>
 * <kbd>numlock</kbd>
