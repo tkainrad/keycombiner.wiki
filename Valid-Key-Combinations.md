@@ -4,9 +4,9 @@
 
 KeyCombiner goes to great lengths to try and find out which key combinations are valid. It does this to be able to exclude invalid combinations from practice. Encountering combinations that cannot be typed during practice is annoying.
 
-In the eyes of KeyCombiner, a valid key combination contains only valid key names that are separated by either `+` or ` `.
+In the eyes of KeyCombiner, a valid key combination contains only valid key names that are separated by either `+` or ` ` (space).
 
-For a combination to work properly during practice, it is also important that key names separated by `+` contain only a single non-modifier key. However, it is fine if non-modifier keys are separated by ` ` to denote a sequence.
+For a combination to work properly during practice, it is also important that key names separated by `+` contain only a single non-modifier key. However, it is fine if non-modifier keys are separated by ` ` (space) to denote a sequence.
 
 ## Available Modifier Names
 
