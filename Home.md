@@ -15,3 +15,4 @@ Please check back in a few days to find more content.
 - [Context VS Category](Context-VS-Category)  
 - [Building Large Custom Collections](Building-large-custom-Collections)
 - [Valid Key Combinations](Valid-Key-Combinations)
+- [Confidence Value](Confidence-Value)
