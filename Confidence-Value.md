@@ -12,7 +12,7 @@ KeyCombiner uses all available practice run statistics to calculate the confiden
 
 The formula is as follows:
 
-<img src="https://render.githubusercontent.com/render/math?math=\frac{num\_correct - num\_skipped - 2 * num\_error}{avg\_time}">
+<img src="https://render.githubusercontent.com/render/math?math=Confidence=\frac{num\_correct - num\_skipped - 2 * num\_error}{avg\_time}">
 
 The average time is in seconds, but *not* rounded to Integers. If it is below 1 second, the confidence value increases accordingly.
 
