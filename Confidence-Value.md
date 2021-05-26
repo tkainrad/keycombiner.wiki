@@ -4,7 +4,7 @@
 
 KeyCombiner uses all available practice run statistics to calculate the confidence value for a combination.The following metrics are considered:
 
-- Number of times that the combination was typed correct
+- Number of times that the combination was typed correctly
 - Number of times that the combination was skipped
 - Number of times that the combination was typed with errors
 - Average time it took to type the combinations
