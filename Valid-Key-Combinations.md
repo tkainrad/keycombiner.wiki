@@ -8,6 +8,8 @@ In the eyes of KeyCombiner, a valid key combination contains only valid key name
 
 For a combination to work properly during practice, it is also important that key names separated by `+` contain only a single non-modifier key. However, it is fine if non-modifier keys are separated by ` ` (space) to denote a sequence.
 
+Key names are _not_ case sensitive, meaning that _Ctrl_ is the same as _ctrl_.
+
 ## Available Modifier Names
 
 * <kbd>cmd</kbd>
