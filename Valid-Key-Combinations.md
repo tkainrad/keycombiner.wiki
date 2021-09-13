@@ -48,3 +48,29 @@ For a combination to work properly during practice, it is also important that ke
 * <kbd>*</kbd>
 * Numpad keys:
   - <kbd>numpad0</kbd> - <kbd>numpad9</kbd>
+
+## Excluded Combinations
+
+Some combinations with valid keys are excluded from practice because web browsers or operating systems intercept them.
+
+### Web
+
+Some web browser keyboard shortcuts cannot be overriden by websites. Hence they are excluded from practice when using KeyCombiner via a browser:
+
+- <kbd>ctrl</kbd>+<kbd>n</kbd>
+- <kbd>ctrl</kbd>+<kbd>t</kbd>
+- <kbd>ctrl</kbd>+<kbd>w</kbd>
+- <kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>n</kbd>
+- <kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>t</kbd>
+- <kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>w</kbd>
+- <kbd>ctrl</kbd>+<kbd>f4</kbd>
+
+These combinations are frequently used also in other software, therefore it is unfortunate that they cannot be practiced with KeyCombiner in the browser. Fortunately, KeyCombiner Desktop allows practicing these combinations.
+
+### Desktop and Web
+
+KeyCombiner Desktop enables practicing of any key combination that is not intercepted at an operating system level. Currently, these combinations are not included when practicing:
+
+- <kbd>alt</kbd>+<kbd>f4</kbd>
+- <kbd>alt</kbd>+<kbd>tab</kbd>
+- <kbd>cmd</kbd>+<kbd>q</kbd>
