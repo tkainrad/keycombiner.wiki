@@ -16,3 +16,4 @@ Please check back in a few days to find more content.
 - [Building Large Custom Collections](Building-large-custom-Collections)
 - [Valid Key Combinations](Valid-Key-Combinations)
 - [Confidence Value](Confidence-Value)
+- [Extented FAQ](Extended-FAQ)
