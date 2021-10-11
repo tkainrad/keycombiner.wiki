@@ -43,6 +43,7 @@ Key names are _not_ case sensitive, meaning that _Ctrl_ is the same as _ctrl_.
 * <kbd>;</kbd>
 * <kbd>=</kbd>
 * <kbd>`</kbd>
+* <kbd>'</kbd>
 * <kbd>]</kbd>
 * <kbd>[</kbd>
 * <kbd>/</kbd>
