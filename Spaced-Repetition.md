@@ -15,10 +15,11 @@ If the combination has been typed correctly more often than wrong during that ru
 - Confidence > 2 -&& <= 5 -> Review Delay = 16 days
 - Confidence > 5 -> Review Delay = 32 days
 
-This means that the delay doesn't increase further once a comination has reached confidence greater 5. In a traditional flashcard system, this might be annoying, as you have to read potentially long questions and then have to manually decide how well you could recall the answer. 
-With KeyCombiner's interactive trainer, this is not the case. You can easily type dozens of mastered combinations in less than a minute. In our experience, retyping well learned combinations from time to time is fun rather than annoying. We are even thinking about settings options that allow to show more mastered combinations each day.
+This means that the delay doesn't increase further once a combination has reached confidence greater than 5. In a traditional flashcard system, this might be annoying, as you have to read potentially long questions and then have to manually decide how well you could recall the answer. 
+With KeyCombiner's interactive trainer, this is not the case. You can easily type dozens of mastered combinations in less than a minute. In our experience, retyping well-learned combinations from time to time is fun rather than annoying. We are even thinking about settings options that allow showing more mastered combinations each day.
 
 ### Important Details
 
-- KeyCombiner includes all your personal combinations *and* combinations from lessons you are enrolled in for spaced-repetition based review.
+- If you have combinations that you do not want to practice because you keep them only as a reference or for instant lookup, you can exclude them from being considered by the spaced repetition algorithm. To do this, go to *Settings->Review Settings*.
+- KeyCombiner includes all your personal combinations *and* combinations from lessons you are enrolled in for spaced-repetition-based review.
 - New combinations are only included for the first review each day. If you want to practice more new combinations on a given day, just enroll in new lessons or practice them directly from your collections.
