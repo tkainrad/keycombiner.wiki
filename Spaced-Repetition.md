@@ -1,5 +1,3 @@
-# Spaced Repetition System
-
 Spaced repetition is a proven system that maximizes the learning efficiency. Most importantly, the system makes sure that you don't forget what you have already learned.
 
 
