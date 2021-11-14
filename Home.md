@@ -17,3 +17,4 @@ Please check back in a few days to find more content.
 - [Valid Key Combinations](Valid-Key-Combinations)
 - [Confidence Value](Confidence-Value)
 - [Extented FAQ](Extended-FAQ)
+- [Spaced Repetition](Spaced-Repetition)
