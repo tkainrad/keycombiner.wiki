@@ -15,7 +15,7 @@ If the combination has been typed correctly more often than wrong during that ru
 | < 1          | 1 day        |
 | >= 1 && <= 2 | 4 days       |
 | > 2 && <= 5  | 16 days      |
-| > 5         | 32           |
+| > 5         | 32 days       |
 
 This means that the delay doesn't increase further once a combination has reached confidence greater than 5. In a traditional flashcard system, this might be annoying, as you have to read potentially long questions and then have to manually decide how well you could recall the answer. 
 With KeyCombiner's interactive trainer, this is not the case. You can easily type dozens of mastered combinations in less than a minute. In our experience, retyping well-learned combinations from time to time is fun rather than annoying. We are even thinking about settings options that allow showing more mastered combinations each day.
