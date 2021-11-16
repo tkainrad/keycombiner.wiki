@@ -6,14 +6,16 @@ Spaced repetition is a proven system that maximizes the learning efficiency. Mos
 KeyCombiner's spaced repetition system is tailored to learning keyboard shortcuts and short text snippets. It makes use of each combination's [Confidence Value](Confidence-Value) to know which combinations you have already learned well, and which ones still need some more practice.
 
 
-To determine the review delay for each combination, the algorithm first looks at the last training run for that combination. If it has been typed wrong more often than correct during that run, it will be included for review again on the following day (Delay 1), no matter the confidence value.
+To determine the review delay for each combination, the algorithm **first looks at the last training run for that combination. If it has been typed wrong more often than correct during that run, it will be included for review again on the following day (Delay 1)**, no matter the confidence value.
 
 If the combination has been typed correctly more often than wrong during that run, the algorithm looks at the confidence value and calculates the review delay as follows:
 
-- Confidence < 1 -> Review Delay = 1 day
-- Confidence >= 1 && <= 2 -> Review Delay = 4 days
-- Confidence > 2 -&& <= 5 -> Review Delay = 16 days
-- Confidence > 5 -> Review Delay = 32 days
+| Confidence  | Review Delay |
+|-------------|--------------|
+| < 1          | 1 day        |
+| >= 1 && <= 2 | 4 days       |
+| > 2 && <= 5  | 16 days      |
+| > 5         | 32           |
 
 This means that the delay doesn't increase further once a combination has reached confidence greater than 5. In a traditional flashcard system, this might be annoying, as you have to read potentially long questions and then have to manually decide how well you could recall the answer. 
 With KeyCombiner's interactive trainer, this is not the case. You can easily type dozens of mastered combinations in less than a minute. In our experience, retyping well-learned combinations from time to time is fun rather than annoying. We are even thinking about settings options that allow showing more mastered combinations each day.
