@@ -17,3 +17,4 @@ However, the set of features has grown so fast that it is no longer possible to 
 - [Confidence Value](Confidence-Value)
 - [Extented FAQ](Extended-FAQ)
 - [Spaced Repetition](Spaced-Repetition)
+- [Instant Lookup](Instant-Lookup)
