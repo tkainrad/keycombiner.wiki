@@ -16,6 +16,6 @@ Unfortunately, this feature is currently not available on Windows and Linux as K
 
 In addition to default shortcuts for the active application combinations from your personal collections and lessons that match the active application, KeyCombiner will always include all other personal collections and lessons at the bottom of the instant lookup table.
 
-This way, your entire shortcut knowledge is always at your fingertips. It also enables you to add shortcuts for applications that KeyCombiner does not recognize. Even though they will not be displayed on top automatically, you can still easily search and browse through them while you are using said application.
+This way, your entire shortcut knowledge is always at your fingertips. It also enables you to add shortcuts for applications that KeyCombiner does not recognize. Even though they will not be displayed on top automatically, you can still easily search and browse through them while you are using the said application.
 
-**Make sure you reload the instant lookup table via Ctrl/Cmd+R after making changes to your personal collections or after enrolling in additional lessons.**
+**Make sure you reload the instant lookup table via Ctrl/Cmd+R after making changes to your personal collections or after enrolling in additional lessons. You must trigger the reload while the instant lookup dialog is shown.**
