@@ -6,6 +6,8 @@ When you activate the instant lookup, KeyCombiner will find out the active appli
 
 In addition, KeyCombiner will show the default shortcuts for the active application using its database of [public collections](https://keycombiner.com/collections/) that is included in a local KeyCombiner Desktop installation. Internet access is not needed for the instant lookup.
 
+Please note that applications for which there is no public collection are currently ignored for this process. You can still include combinations for such applications in your personal collections and then use the instant lookup's search to quickly pull them up.
+
 ## Combinations for Active Browser URL
 
 On macOS, if a web browser is detected as the active application, KeyCombiner can find out the URL of the active tab. This URL is then matched to a public collection and the shortcuts for the active web application are shown on top of the instant lookup in addition to the Browser's default shortcuts.
