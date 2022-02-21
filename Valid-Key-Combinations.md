@@ -36,6 +36,7 @@ Key names are _not_ case sensitive, meaning that _Ctrl_ is the same as _ctrl_.
 * <kbd>ins</kbd>
 * <kbd>del</kbd>
 * <kbd>numlock</kbd>
+* <kbd>prtsc</kbd>
 * <kbd>.</kbd>
 * <kbd>-</kbd>
 * <kbd>,</kbd>
