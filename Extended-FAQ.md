@@ -2,6 +2,10 @@
 
 **See also the main FAQ at https://keycombiner.com/faq/**
 
+###  How can I hide the dock icon on macOS?
+
+If you only want to use the instant lookup and find the menu bar icon to be sufficient, you can just close the KeyCombiner main window to "disable" the dock icon.
+
 ###  I don't like default shortcut bindings. Instead, I like to remap all the keys to my liking, so that they form a coherent, easy-to-remeber set of shortcuts. How does KeyCombiner help with that?
 
 You are in luck, KeyCombiner does allow to set custom bindings! Both in lessons and personal collections, you can edit individual combinations by clicking on the edit icon in each row of the combination table. You can also define entirely new keyboard shortcuts.
