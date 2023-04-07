@@ -1,5 +1,3 @@
-# Confidence Value
-
 ## Calculation
 
 KeyCombiner uses all available practice run statistics to calculate the confidence value for a combination.The following metrics are considered:
