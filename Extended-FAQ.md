@@ -1,5 +1,3 @@
-# Extended FAQ
-
 **See also the main FAQ at https://keycombiner.com/faq/**
 
 ###  How can I hide the dock icon on macOS?
