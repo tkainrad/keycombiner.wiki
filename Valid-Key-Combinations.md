@@ -1,5 +1,3 @@
-# Valid Key Combinations
-
 ## General
 
 KeyCombiner goes to great lengths to try and find out which key combinations are valid. It does this to be able to exclude invalid combinations from practice. Encountering combinations that cannot be typed during practice is annoying.
