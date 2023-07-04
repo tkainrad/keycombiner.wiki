@@ -10,6 +10,11 @@ However, the set of features has grown so fast that it is no longer possible to 
 
 # Table of Contents
 
+## Basic Concepts
+
+
+## Advanced Topics
+
 - [Text Snippets](Text-Snippets)  
 - [Context VS Category](Context-VS-Category)  
 - [Building Large Custom Collections](Building-large-custom-Collections)
