@@ -12,6 +12,9 @@ However, the set of features has grown so fast that it is no longer possible to 
 
 ## Basic Concepts
 
+- [Personal Collections](Personal-Collections)  
+- [Public Collections](Public-Collections)
+- [Instant Lookup](Instant-Lookup)
 
 ## Advanced Topics
 
@@ -22,4 +25,3 @@ However, the set of features has grown so fast that it is no longer possible to 
 - [Confidence Value](Confidence-Value)
 - [Extented FAQ](Extended-FAQ)
 - [Spaced Repetition](Spaced-Repetition)
-- [Instant Lookup](Instant-Lookup)
