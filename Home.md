@@ -14,6 +14,9 @@ However, the set of features has grown so fast that it is no longer possible to 
 
 - [Personal Collections](Personal-Collections)  
 - [Public Collections](Public-Collections)
+- [Confidence Value](Confidence-Value)
+- [Courses](Courses)
+- [Practice History](Practice-History)
 - [Instant Lookup](Instant-Lookup)
 
 ## Advanced Topics
@@ -22,6 +25,5 @@ However, the set of features has grown so fast that it is no longer possible to 
 - [Context VS Category](Context-VS-Category)  
 - [Building Large Custom Collections](Building-large-custom-Collections)
 - [Valid Key Combinations](Valid-Key-Combinations)
-- [Confidence Value](Confidence-Value)
 - [Extented FAQ](Extended-FAQ)
 - [Spaced Repetition](Spaced-Repetition)
