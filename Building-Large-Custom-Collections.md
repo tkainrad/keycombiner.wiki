@@ -1,5 +1,6 @@
 Many KeyCombiner users like to build custom collections with hundreds of manually defined shortcuts. This enables interesting and diverse use cases.
 
+Note: Individual collections are currently restricted to 500 combinations for performance reasons. However, as a _Pro_ user, you can have as many collections as you want.
 
 ## Different Approaches
 
